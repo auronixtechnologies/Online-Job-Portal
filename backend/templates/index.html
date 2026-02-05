@@ -1,0 +1,175 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Online Job Portal{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section style="background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; padding: 6rem 2rem; position: relative; overflow: hidden;">
+    <div style="max-width: 1280px; margin: 0 auto; text-align: center;">
+        <h1 style="font-size: 3.5rem; font-weight: 900; margin-bottom: 1.5rem; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Your Dream Job Awaits</h1>
+        <p style="font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.95; line-height: 1.6;">Find entry-level opportunities perfect for freshers and kickstart your career with the right company</p>
+        
+        <!-- Search Bar -->
+        <div style="max-width: 700px; margin: 2.5rem auto; display: flex; gap: 0.5rem; background: white; padding: 0.5rem; border-radius: 0.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.15); overflow: hidden;">
+            <input type="text" id="search-jobs" placeholder="Search job title, location..." style="flex: 1; border: none; padding: 1rem 1.5rem; font-size: 1rem; outline: none; background: white;">
+            <button style="background: #10B981; color: white; border: none; padding: 1rem 2.5rem; font-weight: 700; cursor: pointer; transition: all 0.3s; border-radius: 0.25rem;" onMouseEnter="this.style.background='#059669'" onMouseLeave="this.style.background='#10B981'">Search</button>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 4rem; margin-top: 3rem; flex-wrap: wrap;">
+            <div>
+                <div style="font-size: 2.5rem; font-weight: 900; display: block; margin-bottom: 0.5rem;">500+</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Active Jobs</div>
+            </div>
+            <div>
+                <div style="font-size: 2.5rem; font-weight: 900; display: block; margin-bottom: 0.5rem;">1000+</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Companies</div>
+            </div>
+            <div>
+                <div style="font-size: 2.5rem; font-weight: 900; display: block; margin-bottom: 0.5rem;">5000+</div>
+                <div style="font-size: 0.9rem; opacity: 0.9;">Placements</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Jobs Section -->
+<section style="max-width: 1280px; margin: 0 auto; padding: 4rem 2rem;">
+    <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 3.5rem; text-align: center; color: #1F2937;">Featured Job Opportunities</h2>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
+        <!-- Job Card 1 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border: 1px solid #E5E7EB; transition: all 0.3s ease; height: 100%;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 3px; background: linear-gradient(90deg, #3B82F6 0%, #2563EB 100%);"></div>
+            <div style="padding: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #1F2937; margin: 0; margin-bottom: 0.5rem;">Junior Developer</h3>
+                        <p style="color: #6B7280; font-weight: 500; margin: 0;">Tech Company Inc.</p>
+                    </div>
+                    <button style="background: none; border: none; font-size: 1.5rem; cursor: pointer; transition: transform 0.2s; color: #D1D5DB;">♡</button>
+                </div>
+                
+                <div style="font-size: 0.9rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #E5E7EB;">
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Location:</span> New York, NY</p>
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Type:</span> Full-time</p>
+                    <p style="margin-bottom: 0;"><span style="font-weight: 600;">Salary:</span> $50k - $70k/year</p>
+                </div>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <span style="background: #DBEAFE; color: #3B82F6; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">Python</span>
+                    <span style="background: #DBEAFE; color: #3B82F6; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">Django</span>
+                </div>
+                
+                <a href="#" style="display: block; width: 100%; background: #3B82F6; color: white; text-align: center; padding: 0.875rem 1.5rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; transition: all 0.3s ease; border: none;" onMouseEnter="this.style.background='#2563EB'; this.style.boxShadow='0 4px 12px rgba(59,130,246,0.35)'; this.style.transform='translateY(-2px)'" onMouseLeave="this.style.background='#3B82F6'; this.style.boxShadow='none'; this.style.transform='translateY(0)'">
+                    View Details & Apply
+                </a>
+            </div>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border: 1px solid #E5E7EB; transition: all 0.3s ease; height: 100%;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 3px; background: linear-gradient(90deg, #10B981 0%, #059669 100%);"></div>
+            <div style="padding: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #1F2937; margin: 0; margin-bottom: 0.5rem;">Data Analyst</h3>
+                        <p style="color: #6B7280; font-weight: 500; margin: 0;">Analytics Company</p>
+                    </div>
+                    <button style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #D1D5DB;">♡</button>
+                </div>
+                
+                <div style="font-size: 0.9rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #E5E7EB;">
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Location:</span> San Francisco, CA</p>
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Type:</span> Full-time</p>
+                    <p style="margin-bottom: 0;"><span style="font-weight: 600;">Salary:</span> $60k - $80k/year</p>
+                </div>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <span style="background: #DCFCE7; color: #10B981; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">SQL</span>
+                    <span style="background: #DCFCE7; color: #10B981; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">Python</span>
+                </div>
+                
+                <a href="#" style="display: block; width: 100%; background: #10B981; color: white; text-align: center; padding: 0.875rem 1.5rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; transition: all 0.3s ease;" onMouseEnter="this.style.background='#059669'; this.style.transform='translateY(-2px)'" onMouseLeave="this.style.background='#10B981'; this.style.transform='translateY(0)'">
+                    View Details & Apply
+                </a>
+            </div>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); border: 1px solid #E5E7EB; transition: all 0.3s ease; height: 100%;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 3px; background: linear-gradient(90deg, #A855F7 0%, #9333EA 100%);"></div>
+            <div style="padding: 2rem;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem;">
+                    <div>
+                        <h3 style="font-size: 1.3rem; font-weight: 700; color: #1F2937; margin: 0; margin-bottom: 0.5rem;">UI/UX Designer</h3>
+                        <p style="color: #6B7280; font-weight: 500; margin: 0;">Design Studio</p>
+                    </div>
+                    <button style="background: none; border: none; font-size: 1.5rem; cursor: pointer; color: #D1D5DB;">♡</button>
+                </div>
+                
+                <div style="font-size: 0.9rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #E5E7EB;">
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Location:</span> Los Angeles, CA</p>
+                    <p style="margin-bottom: 0.5rem;"><span style="font-weight: 600;">Type:</span> Contract</p>
+                    <p style="margin-bottom: 0;"><span style="font-weight: 600;">Salary:</span> $45k - $65k/year</p>
+                </div>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.5rem;">
+                    <span style="background: #E9D5FF; color: #7E22CE; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">Figma</span>
+                    <span style="background: #E9D5FF; color: #7E22CE; padding: 0.4rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">UI Design</span>
+                </div>
+                
+                <a href="#" style="display: block; width: 100%; background: #A855F7; color: white; text-align: center; padding: 0.875rem 1.5rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; transition: all 0.3s ease;" onMouseEnter="this.style.background='#9333EA'; this.style.transform='translateY(-2px)'" onMouseLeave="this.style.background='#A855F7'; this.style.transform='translateY(0)'">
+                    View Details & Apply
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 3rem;">
+        <a href="/jobs/" style="display: inline-block; background: #3B82F6; color: white; padding: 1rem 2rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; box-shadow: 0 2px 8px rgba(59,130,246,0.2); transition: all 0.3s ease;" onMouseEnter="this.style.background='#2563EB'; this.style.boxShadow='0 4px 16px rgba(59,130,246,0.3)'; this.style.transform='translateY(-2px)'" onMouseLeave="this.style.background='#3B82F6'; this.style.boxShadow='0 2px 8px rgba(59,130,246,0.2)'; this.style.transform='translateY(0)'">
+            View All Jobs →
+        </a>
+    </div>
+</section>
+
+<!-- How It Works Section -->
+<section style="background: #F9FAFB; padding: 4rem 2rem;">
+    <div style="max-width: 1280px; margin: 0 auto;">
+        <h2 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 3.5rem; text-align: center; color: #1F2937;">How It Works</h2>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem;">
+            <div style="text-align: center;">
+                <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 900; margin: 0 auto 1.5rem; box-shadow: 0 4px 15px rgba(59,130,246,0.3);">1</div>
+                <h4 style="color: #1F2937; margin-bottom: 1rem; font-weight: 700; font-size: 1.1rem;">Create Profile</h4>
+                <p style="color: #6B7280; font-size: 0.9rem; line-height: 1.6;">Set up your profile and upload your resume in minutes</p>
+            </div>
+            <div style="text-align: center;">
+                <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 900; margin: 0 auto 1.5rem; box-shadow: 0 4px 15px rgba(59,130,246,0.3);">2</div>
+                <h4 style="color: #1F2937; margin-bottom: 1rem; font-weight: 700; font-size: 1.1rem;">Search Jobs</h4>
+                <p style="color: #6B7280; font-size: 0.9rem; line-height: 1.6;">Browse and filter thousands of job listings</p>
+            </div>
+            <div style="text-align: center;">
+                <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 900; margin: 0 auto 1.5rem; box-shadow: 0 4px 15px rgba(59,130,246,0.3);">3</div>
+                <h4 style="color: #1F2937; margin-bottom: 1rem; font-weight: 700; font-size: 1.1rem;">Apply</h4>
+                <p style="color: #6B7280; font-size: 0.9rem; line-height: 1.6;">Submit your application in one click</p>
+            </div>
+            <div style="text-align: center;">
+                <div style="width: 70px; height: 70px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 900; margin: 0 auto 1.5rem; box-shadow: 0 4px 15px rgba(59,130,246,0.3);">4</div>
+                <h4 style="color: #1F2937; margin-bottom: 1rem; font-weight: 700; font-size: 1.1rem;">Get Hired</h4>
+                <p style="color: #6B7280; font-size: 0.9rem; line-height: 1.6;">Land your dream job and start your career</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section style="background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); color: white; padding: 5rem 2rem;">
+    <div style="max-width: 1280px; margin: 0 auto; text-align: center;">
+        <h2 style="font-size: 2.75rem; font-weight: 800; color: white; margin-bottom: 1.5rem;">Ready to Start Your Journey?</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 2.5rem; opacity: 0.95; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">Join thousands of freshers who have landed their dream jobs with the right opportunities</p>
+        <a href="/register/" style="display: inline-block; background: white; color: #3B82F6; padding: 1.125rem 2.5rem; border: none; border-radius: 0.375rem; text-decoration: none; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" onMouseEnter="this.style.background='#F9FAFB'; this.style.boxShadow='0 8px 25px rgba(0,0,0,0.2)'; this.style.transform='translateY(-2px)'" onMouseLeave="this.style.background='white'; this.style.boxShadow='0 4px 15px rgba(0,0,0,0.15)'; this.style.transform='translateY(0)'">
+            Get Started Now →
+        </a>
+    </div>
+</section>
+{% endblock %}

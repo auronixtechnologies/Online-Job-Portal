@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Online Job Portal - Opportunities for Freshers{% endblock %}</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #3B82F6; --secondary: #10B981; --dark: #1F2937; --gray: #6B7280; --light: #F9FAFB; --border: #E5E7EB; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--light); color: var(--dark); }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav style="background: white; box-shadow: 0 2px 12px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 50;">
+        <div style="max-width: 1280px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center;">
+            <div style="font-size: 1.5rem; font-weight: 900; color: var(--primary);">
+                <a href="/" style="color: inherit; text-decoration: none;">JobPortal</a>
+            </div>
+            <ul style="display: flex; list-style: none; gap: 2.5rem; align-items: center;">
+                <li><a href="/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Home</a></li>
+                <li><a href="/jobs/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Jobs</a></li>
+                <li><a href="/companies/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Companies</a></li>
+                {% if user.is_authenticated %}
+                    <li><a href="/dashboard/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Dashboard</a></li>
+                    <li><a href="/logout/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Logout</a></li>
+                {% else %}
+                    <li><a href="/login/" style="color: var(--dark); text-decoration: none; font-weight: 500;">Login</a></li>
+                    <li><a href="/register/" style="background: var(--primary); color: white; padding: 0.6rem 1.5rem; border-radius: 0.5rem; text-decoration: none; font-weight: 600; display: inline-block; box-shadow: 0 2px 8px rgba(59,130,246,0.25); transition: all 0.3s;">Register</a></li>
+                {% endif %}
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Messages -->
+    {% if messages %}
+        <div style="max-width: 1280px; margin: 0 auto; padding: 1.5rem 2rem;">
+            {% for message in messages %}
+                <div style="background: #DCFCE7; border: 1px solid #86EFAC; color: #15803D; padding: 1rem; border-radius: 0.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                    ✓ {{ message }}
+                </div>
+            {% endfor %}
+        </div>
+    {% endif %}
+
+    <!-- Main Content -->
+    <main style="min-height: calc(100vh - 200px);">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer style="background: var(--dark); color: white; padding: 4rem 2rem 2rem; margin-top: 4rem;">
+        <div style="max-width: 1280px; margin: 0 auto;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.5rem; margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-weight: 700; margin-bottom: 1.25rem; font-size: 1.125rem;">JobPortal</h3>
+                    <p style="line-height: 1.6; opacity: 0.9;">Connecting freshers with opportunities and building careers</p>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.25rem;">For Job Seekers</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.75rem;"><a href="/jobs/" style="color: #D1D5DB; text-decoration: none;">Browse Jobs</a></li>
+                        <li style="margin-bottom: 0.75rem;"><a href="/profile/" style="color: #D1D5DB; text-decoration: none;">My Profile</a></li>
+                        <li><a href="/applications/" style="color: #D1D5DB; text-decoration: none;">My Applications</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.25rem;">For Employers</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.75rem;"><a href="/employer/jobs/" style="color: #D1D5DB; text-decoration: none;">Post Jobs</a></li>
+                        <li style="margin-bottom: 0.75rem;"><a href="/employer/dashboard/" style="color: #D1D5DB; text-decoration: none;">Dashboard</a></li>
+                        <li><a href="/employer/profile/" style="color: #D1D5DB; text-decoration: none;">Company Profile</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-weight: 700; margin-bottom: 1.25rem;">Legal</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.75rem;"><a href="/privacy/" style="color: #D1D5DB; text-decoration: none;">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.75rem;"><a href="/terms/" style="color: #D1D5DB; text-decoration: none;">Terms & Conditions</a></li>
+                        <li><a href="/contact/" style="color: #D1D5DB; text-decoration: none;">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="border-top: 1px solid #374151; padding-top: 2rem; text-align: center; color: #9CA3AF; font-size: 0.9rem;">
+                <p>&copy; 2026 JobPortal. All rights reserved. | Connecting Talent with Opportunity</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'js/main.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

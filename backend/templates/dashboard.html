@@ -1,0 +1,190 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard - Job Seeker{% endblock %}
+
+{% block content %}
+<div style="max-width:1200px;margin:0 auto;padding:48px 16px;">
+    <div style="display:grid;grid-template-columns:1fr;gap:32px;">
+        
+        <!-- Sidebar -->
+        <div style="position:relative;">
+            <div style="background:#ffffff;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);padding:24px;position:sticky;top:80px;">
+                <div style="text-align:center;margin-bottom:24px;">
+                    {% if user.profile_picture %}
+                        <img src="{{ user.profile_picture.url }}" alt="Profile"
+                             style="width:96px;height:96px;border-radius:50%;margin:0 auto 16px;object-fit:cover;">
+                    {% else %}
+                        <div style="width:96px;height:96px;border-radius:50%;margin:0 auto 16px;
+                                    background:#2563eb;color:#ffffff;display:flex;
+                                    align-items:center;justify-content:center;font-size:36px;font-weight:bold;">
+                            {{ user.first_name|first|upper }}
+                        </div>
+                    {% endif %}
+                    <h3 style="font-size:20px;font-weight:700;margin-bottom:4px;">
+                        {{ user.get_full_name }}
+                    </h3>
+                    <p style="color:#6b7280;font-size:14px;">
+                        {{ user.email }}
+                    </p>
+                </div>
+
+                <nav style="display:flex;flex-direction:column;gap:8px;border-top:1px solid #e5e7eb;padding-top:16px;">
+                    <a href="/dashboard/" style="padding:10px 16px;border-radius:8px;background:#2563eb;color:#ffffff;text-decoration:none;">
+                        Overview
+                    </a>
+                    <a href="/profile/" style="padding:10px 16px;border-radius:8px;text-decoration:none;color:#111827;">
+                        My Profile
+                    </a>
+                    <a href="/applications/" style="padding:10px 16px;border-radius:8px;text-decoration:none;color:#111827;">
+                        My Applications
+                    </a>
+                    <a href="/saved-jobs/" style="padding:10px 16px;border-radius:8px;text-decoration:none;color:#111827;">
+                        Saved Jobs
+                    </a>
+                    <a href="/settings/" style="padding:10px 16px;border-radius:8px;text-decoration:none;color:#111827;">
+                        Settings
+                    </a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div style="display:flex;flex-direction:column;gap:32px;">
+            
+            <!-- Welcome Card -->
+            <div style="background:linear-gradient(90deg,#2563eb,#1d4ed8);
+                        color:#ffffff;border-radius:12px;padding:32px;">
+                <h1 style="font-size:36px;font-weight:800;margin-bottom:8px;">
+                    Welcome back, {{ user.first_name }}!
+                </h1>
+                <p style="font-size:18px;">
+                    Find your next opportunity with us
+                </p>
+            </div>
+
+            <!-- Statistics -->
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;">
+                <div style="background:#ffffff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                            padding:24px;text-align:center;">
+                    <div style="font-size:36px;font-weight:800;color:#2563eb;">
+                        {{ applications|length }}
+                    </div>
+                    <p style="color:#6b7280;">Applications</p>
+                </div>
+
+                <div style="background:#ffffff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                            padding:24px;text-align:center;">
+                    <div style="font-size:36px;font-weight:800;color:#16a34a;">
+                        3
+                    </div>
+                    <p style="color:#6b7280;">Saved Jobs</p>
+                </div>
+
+                <div style="background:#ffffff;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);
+                            padding:24px;text-align:center;">
+                    <div style="font-size:36px;font-weight:800;color:#9333ea;">
+                        1
+                    </div>
+                    <p style="color:#6b7280;">Interviews</p>
+                </div>
+            </div>
+
+            <!-- Recent Applications -->
+            <div style="background:#ffffff;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                        padding:24px;">
+                <h2 style="font-size:24px;font-weight:700;margin-bottom:24px;">
+                    Recent Applications
+                </h2>
+
+                {% if applications %}
+                    <div style="display:flex;flex-direction:column;gap:16px;">
+                        {% for app in applications %}
+                            <div style="border-left:4px solid #2563eb;padding-left:16px;padding-top:8px;padding-bottom:8px;">
+                                <h3 style="font-weight:700;">
+                                    {{ app.job.title }}
+                                </h3>
+                                <p style="font-size:14px;color:#6b7280;">
+                                    {{ app.job.employer.company_profile.name }} • Applied {{ app.applied_at|date:'M d, Y' }}
+                                </p>
+                                    <span style="
+                                        display:inline-block;
+                                        margin-top:8px;
+                                        padding:4px 12px;
+                                        font-size:14px;
+                                        border-radius:9999px;
+                                        {% if app.status == 'applied' %}
+                                            background:#dbeafe;color:#2563eb;
+                                        {% elif app.status == 'shortlisted' %}
+                                            background:#dcfce7;color:#16a34a;
+                                        {% elif app.status == 'rejected' %}
+                                            background:#fee2e2;color:#dc2626;
+                                        {% else %}
+                                            background:#fef9c3;color:#ca8a04;
+                                        {% endif %}
+                                    ">
+                                        {{ app.get_status_display }}
+                                    </span>
+
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p style="color:#6b7280;">
+                        No applications yet.
+                        <a href="/jobs/" style="color:#2563eb;text-decoration:underline;">
+                            Start exploring jobs
+                        </a>
+                    </p>
+                {% endif %}
+            </div>
+
+            <!-- Profile Completion -->
+            <div style="background:#ffffff;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                        padding:24px;">
+                <h2 style="font-size:24px;font-weight:700;margin-bottom:16px;">
+                    Profile Completion
+                </h2>
+                <div style="background:#e5e7eb;border-radius:9999px;height:16px;margin-bottom:8px;">
+                    <div style="background:#2563eb;height:16px;border-radius:9999px;width:60%;"></div>
+                </div>
+                <p style="font-size:14px;color:#6b7280;margin-bottom:16px;">
+                    Complete 60% of your profile
+                </p>
+                <a href="/profile/"
+                   style="display:inline-block;background:#2563eb;color:#ffffff;
+                          padding:10px 24px;border-radius:8px;text-decoration:none;">
+                    Complete Profile
+                </a>
+            </div>
+
+            <!-- Recommended Jobs -->
+            <div style="background:#ffffff;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                        padding:24px;">
+                <h2 style="font-size:24px;font-weight:700;margin-bottom:24px;">
+                    Recommended For You
+                </h2>
+                <div style="display:flex;flex-direction:column;gap:16px;">
+                    <div style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;">
+                        <h3 style="font-size:18px;font-weight:700;">Senior Python Developer</h3>
+                        <p style="color:#6b7280;">TechCorp Solutions</p>
+                        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;">
+                            <span style="font-size:14px;">New York, NY • Full-time</span>
+                            <a href="#" style="color:#2563eb;text-decoration:underline;">View →</a>
+                        </div>
+                    </div>
+
+                    <div style="border:1px solid #e5e7eb;border-radius:12px;padding:16px;">
+                        <h3 style="font-size:18px;font-weight:700;">Backend Engineer</h3>
+                        <p style="color:#6b7280;">StartUp Inc.</p>
+                        <div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center;">
+                            <span style="font-size:14px;">San Francisco, CA • Full-time</span>
+                            <a href="#" style="color:#2563eb;text-decoration:underline;">View →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

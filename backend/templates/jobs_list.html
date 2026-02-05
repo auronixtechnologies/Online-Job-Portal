@@ -1,0 +1,267 @@
+{% extends 'base.html' %}
+
+{% block title %}Browse Jobs - Online Job Portal{% endblock %}
+
+{% block content %}
+<div style="max-width:1200px;margin:0 auto;padding:48px 16px;">
+    <h1 style="font-size:36px;font-weight:800;margin-bottom:32px;">
+        Available Job Opportunities
+    </h1>
+
+    <div style="display:grid;grid-template-columns:1fr;gap:32px;">
+
+        <!-- Sidebar Filters -->
+        <div>
+            <div style="background:#ffffff;border-radius:12px;
+                        box-shadow:0 10px 25px rgba(0,0,0,0.1);padding:24px;">
+                <h3 style="font-size:20px;font-weight:700;margin-bottom:16px;">
+                    Filters
+                </h3>
+
+                <!-- Search -->
+                <div style="margin-bottom:24px;">
+                    <input type="text" placeholder="Job title or keyword"
+                           style="width:100%;padding:10px 16px;
+                                  border:1px solid #d1d5db;border-radius:8px;
+                                  outline:none;">
+                </div>
+
+                <!-- Job Type -->
+                <div style="margin-bottom:24px;">
+                    <h4 style="font-weight:700;margin-bottom:8px;">Job Type</h4>
+
+                    <label style="display:flex;align-items:center;margin-bottom:8px;">
+                        <input type="checkbox" style="margin-right:8px;">
+                        <span>Full-time</span>
+                    </label>
+                    <label style="display:flex;align-items:center;margin-bottom:8px;">
+                        <input type="checkbox" style="margin-right:8px;">
+                        <span>Part-time</span>
+                    </label>
+                    <label style="display:flex;align-items:center;margin-bottom:8px;">
+                        <input type="checkbox" style="margin-right:8px;">
+                        <span>Contract</span>
+                    </label>
+                    <label style="display:flex;align-items:center;">
+                        <input type="checkbox" style="margin-right:8px;">
+                        <span>Internship</span>
+                    </label>
+                </div>
+
+                <!-- Location -->
+                <div style="margin-bottom:24px;">
+                    <h4 style="font-weight:700;margin-bottom:8px;">Location</h4>
+                    <input type="text" placeholder="City or country"
+                           style="width:100%;padding:10px 16px;
+                                  border:1px solid #d1d5db;border-radius:8px;
+                                  outline:none;">
+                </div>
+
+                <!-- Salary Range -->
+                <div style="margin-bottom:24px;">
+                    <h4 style="font-weight:700;margin-bottom:8px;">Salary Range</h4>
+                    <input type="range" min="0" max="200000" style="width:100%;">
+                    <p style="font-size:14px;color:#6b7280;margin-top:8px;">
+                        $0 - $200,000+
+                    </p>
+                </div>
+
+                <!-- Apply Filters Button -->
+                <button style="width:100%;background:#2563eb;color:#ffffff;
+                               padding:10px;border-radius:8px;
+                               border:none;font-weight:600;cursor:pointer;">
+                    Apply Filters
+                </button>
+            </div>
+        </div>
+
+        <!-- Job Listings -->
+        <div>
+            <div style="display:flex;flex-direction:column;gap:24px;">
+
+                <!-- Job Card 1 -->
+                <div style="background:#ffffff;border-radius:12px;
+                            box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                            padding:24px;">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;">
+                        <div>
+                            <h2 style="font-size:24px;font-weight:700;margin-bottom:8px;">
+                                Junior Python Developer
+                            </h2>
+                            <p style="color:#6b7280;font-size:18px;">
+                                TechCorp Solutions
+                            </p>
+                        </div>
+                        <button style="font-size:28px;color:#d1d5db;background:none;border:none;cursor:pointer;">
+                            ♡
+                        </button>
+                    </div>
+
+                    <p style="color:#6b7280;margin-bottom:16px;">
+                        We are looking for a passionate Junior Python Developer to join our growing team.
+                        You will work on exciting projects and grow your skills with experienced mentors.
+                    </p>
+
+                    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px;">
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Location</p>
+                            <p style="font-weight:700;">New York, NY</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Job Type</p>
+                            <p style="font-weight:700;">Full-time</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Experience</p>
+                            <p style="font-weight:700;">Fresher</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Salary</p>
+                            <p style="font-weight:700;">$50k - $70k</p>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+                        <span style="background:#dbeafe;color:#2563eb;padding:4px 12px;border-radius:9999px;font-size:14px;">Python</span>
+                        <span style="background:#dbeafe;color:#2563eb;padding:4px 12px;border-radius:9999px;font-size:14px;">Django</span>
+                        <span style="background:#dbeafe;color:#2563eb;padding:4px 12px;border-radius:9999px;font-size:14px;">SQL</span>
+                        <span style="background:#dbeafe;color:#2563eb;padding:4px 12px;border-radius:9999px;font-size:14px;">REST API</span>
+                    </div>
+
+                    <a href="/jobs/1/"
+                       style="display:inline-block;background:#2563eb;color:#ffffff;
+                              padding:10px 24px;border-radius:8px;
+                              text-decoration:none;font-weight:600;">
+                        View Details & Apply
+                    </a>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div style="background:#ffffff;border-radius:12px;
+                            box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                            padding:24px;">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;">
+                        <div>
+                            <h2 style="font-size:24px;font-weight:700;margin-bottom:8px;">
+                                Data Analyst Intern
+                            </h2>
+                            <p style="color:#6b7280;font-size:18px;">
+                                DataMind Inc.
+                            </p>
+                        </div>
+                        <button style="font-size:28px;color:#d1d5db;background:none;border:none;cursor:pointer;">
+                            ♡
+                        </button>
+                    </div>
+
+                    <p style="color:#6b7280;margin-bottom:16px;">
+                        Join our data team as an intern and learn from industry experts.
+                        Work with real datasets and contribute to meaningful analytics projects.
+                    </p>
+
+                    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px;">
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Location</p>
+                            <p style="font-weight:700;">San Francisco, CA</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Job Type</p>
+                            <p style="font-weight:700;">Internship</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Experience</p>
+                            <p style="font-weight:700;">Fresher</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Salary</p>
+                            <p style="font-weight:700;">$25k - $35k</p>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+                        <span style="background:#dcfce7;color:#16a34a;padding:4px 12px;border-radius:9999px;font-size:14px;">SQL</span>
+                        <span style="background:#dcfce7;color:#16a34a;padding:4px 12px;border-radius:9999px;font-size:14px;">Python</span>
+                        <span style="background:#dcfce7;color:#16a34a;padding:4px 12px;border-radius:9999px;font-size:14px;">Excel</span>
+                        <span style="background:#dcfce7;color:#16a34a;padding:4px 12px;border-radius:9999px;font-size:14px;">Tableau</span>
+                    </div>
+
+                    <a href="/jobs/2/"
+                       style="display:inline-block;background:#16a34a;color:#ffffff;
+                              padding:10px 24px;border-radius:8px;
+                              text-decoration:none;font-weight:600;">
+                        View Details & Apply
+                    </a>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div style="background:#ffffff;border-radius:12px;
+                            box-shadow:0 10px 25px rgba(0,0,0,0.1);
+                            padding:24px;">
+                    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;">
+                        <div>
+                            <h2 style="font-size:24px;font-weight:700;margin-bottom:8px;">
+                                Frontend Developer
+                            </h2>
+                            <p style="color:#6b7280;font-size:18px;">
+                                WebDesign Pro
+                            </p>
+                        </div>
+                        <button style="font-size:28px;color:#d1d5db;background:none;border:none;cursor:pointer;">
+                            ♡
+                        </button>
+                    </div>
+
+                    <p style="color:#6b7280;margin-bottom:16px;">
+                        Create beautiful and responsive user interfaces for our web applications.
+                        You'll be working with modern technologies and best practices.
+                    </p>
+
+                    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:16px;">
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Location</p>
+                            <p style="font-weight:700;">Los Angeles, CA</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Job Type</p>
+                            <p style="font-weight:700;">Full-time</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Experience</p>
+                            <p style="font-weight:700;">Fresher</p>
+                        </div>
+                        <div>
+                            <p style="font-size:14px;color:#6b7280;">Salary</p>
+                            <p style="font-weight:700;">$45k - $65k</p>
+                        </div>
+                    </div>
+
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
+                        <span style="background:#f3e8ff;color:#7c3aed;padding:4px 12px;border-radius:9999px;font-size:14px;">React</span>
+                        <span style="background:#f3e8ff;color:#7c3aed;padding:4px 12px;border-radius:9999px;font-size:14px;">JavaScript</span>
+                        <span style="background:#f3e8ff;color:#7c3aed;padding:4px 12px;border-radius:9999px;font-size:14px;">TailwindCSS</span>
+                        <span style="background:#f3e8ff;color:#7c3aed;padding:4px 12px;border-radius:9999px;font-size:14px;">HTML/CSS</span>
+                    </div>
+
+                    <a href="/jobs/3/"
+                       style="display:inline-block;background:#7c3aed;color:#ffffff;
+                              padding:10px 24px;border-radius:8px;
+                              text-decoration:none;font-weight:600;">
+                        View Details & Apply
+                    </a>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div style="display:flex;justify-content:center;gap:16px;margin-top:48px;">
+                <button style="padding:8px 16px;border:1px solid #d1d5db;border-radius:8px;background:#ffffff;">
+                    ← Previous
+                </button>
+                <span style="padding:8px 16px;">Page 1 of 10</span>
+                <button style="padding:8px 16px;border:1px solid #d1d5db;border-radius:8px;background:#ffffff;">
+                    Next →
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

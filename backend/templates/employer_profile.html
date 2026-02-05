@@ -1,0 +1,190 @@
+{% extends 'base.html' %}
+
+{% block title %}Company Profile - Online Job Portal{% endblock %}
+
+{% block content %}
+<div style="max-width: 1000px; margin: 0 auto; padding: 3rem 2rem;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+        <h1 style="font-size: 2.5rem; font-weight: 800; color: #1F2937; margin: 0;">Company Profile</h1>
+        <button style="background: #3B82F6; color: white; padding: 0.75rem 2rem; border: none; border-radius: 0.375rem; font-weight: 700; cursor: pointer; transition: all 0.3s;" onMouseEnter="this.style.background='#2563EB'" onMouseLeave="this.style.background='#3B82F6'">Edit Profile</button>
+    </div>
+
+    <!-- Company Header -->
+    <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2.5rem; margin-bottom: 2rem;">
+        <div style="display: grid; grid-template-columns: 150px 1fr; gap: 2rem; align-items: start;">
+            <div style="width: 150px; height: 150px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); border-radius: 0.75rem; display: flex; align-items: center; justify-content: center; color: white; font-weight: 800; font-size: 3rem;">TC</div>
+            
+            <div>
+                <h2 style="font-size: 2rem; font-weight: 800; color: #1F2937; margin: 0 0 0.5rem 0;">Tech Company Inc.</h2>
+                <p style="color: #6B7280; font-size: 1rem; margin: 0 0 1.5rem 0; font-weight: 500;">Information Technology & Software Development</p>
+                
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem;">
+                    <div>
+                        <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Company Size</p>
+                        <p style="color: #1F2937; font-weight: 700; margin: 0;">500+ Employees</p>
+                    </div>
+                    <div>
+                        <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Founded</p>
+                        <p style="color: #1F2937; font-weight: 700; margin: 0;">2010</p>
+                    </div>
+                    <div>
+                        <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Location</p>
+                        <p style="color: #1F2937; font-weight: 700; margin: 0;">San Francisco, CA</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <p style="color: #374151; line-height: 1.6;">
+                        Leading technology company specializing in innovative web and mobile solutions. We're committed to delivering cutting-edge software products that transform businesses and improve user experiences.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Company Details -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+        <!-- Contact Information -->
+        <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0;">Contact Information</h3>
+                <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600; font-size: 0.9rem;">Edit</a>
+            </div>
+            
+            <div style="space-y: 1rem;">
+                <div style="margin-bottom: 1.5rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Email</p>
+                    <p style="color: #1F2937; margin: 0;">contact@techcompany.com</p>
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Phone</p>
+                    <p style="color: #1F2937; margin: 0;">+1 (555) 123-4567</p>
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Website</p>
+                    <a href="#" style="color: #3B82F6; text-decoration: none;">www.techcompany.com</a>
+                </div>
+                
+                <div>
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Address</p>
+                    <p style="color: #1F2937; margin: 0; line-height: 1.5;">123 Tech Street<br>San Francisco, CA 94105<br>United States</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Company Stats -->
+        <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0 0 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">Statistics</h3>
+            
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="padding: 1rem; background: #EFF6FF; border-radius: 0.375rem; border-left: 4px solid #3B82F6;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Active Job Listings</p>
+                    <p style="font-size: 1.75rem; font-weight: 800; color: #3B82F6; margin: 0;">12</p>
+                </div>
+                
+                <div style="padding: 1rem; background: #F0FDF4; border-radius: 0.375rem; border-left: 4px solid #10B981;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Total Applications Received</p>
+                    <p style="font-size: 1.75rem; font-weight: 800; color: #10B981; margin: 0;">248</p>
+                </div>
+                
+                <div style="padding: 1rem; background: #FAF5FF; border-radius: 0.375rem; border-left: 4px solid #A855F7;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0; font-weight: 600;">Employees Hired</p>
+                    <p style="font-size: 1.75rem; font-weight: 800; color: #A855F7; margin: 0;">18</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Links & Services -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+        <!-- Social Links -->
+        <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0;">Social Links</h3>
+                <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600; font-size: 0.9rem;">Edit</a>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div style="padding: 1rem; border: 1px solid #E5E7EB; border-radius: 0.375rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0;">LinkedIn</p>
+                    <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600;">company/techcompany</a>
+                </div>
+                
+                <div style="padding: 1rem; border: 1px solid #E5E7EB; border-radius: 0.375rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0;">Twitter</p>
+                    <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600;">@techcompany</a>
+                </div>
+                
+                <div style="padding: 1rem; border: 1px solid #E5E7EB; border-radius: 0.375rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0;">Facebook</p>
+                    <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600;">TechCompanyInc</a>
+                </div>
+                
+                <div style="padding: 1rem; border: 1px solid #E5E7EB; border-radius: 0.375rem;">
+                    <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 0.25rem 0;">Instagram</p>
+                    <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600;">@techcompany</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Company Services -->
+        <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0;">Company Services</h3>
+                <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600; font-size: 0.9rem;">Edit</a>
+            </div>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+                <span style="background: #DBEAFE; color: #3B82F6; padding: 0.5rem 1rem; border-radius: 20px; font-weight: 600;">Software Development</span>
+                <span style="background: #DBEAFE; color: #3B82F6; padding: 0.5rem 1rem; border-radius: 20px; font-weight: 600;">Web Development</span>
+                <span style="background: #DBEAFE; color: #3B82F6; padding: 0.5rem 1rem; border-radius: 20px; font-weight: 600;">Mobile Apps</span>
+                <span style="background: #DBEAFE; color: #3B82F6; padding: 0.5rem 1rem; border-radius: 20px; font-weight: 600;">Cloud Solutions</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Company Description -->
+    <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem; margin-bottom: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0;">About Company</h3>
+            <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600; font-size: 0.9rem;">Edit</a>
+        </div>
+        
+        <p style="color: #374151; line-height: 1.8;">
+            Founded in 2010, Tech Company Inc. has grown to become a leading provider of innovative software solutions. Our team of talented engineers and designers is dedicated to creating products that solve real-world problems and improve the way people work. With offices across the United States and Europe, we serve clients ranging from startups to Fortune 500 companies. We're committed to innovation, quality, and customer success.
+        </p>
+    </div>
+
+    <!-- Company Culture & Benefits -->
+    <div style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+            <h3 style="font-size: 1.1rem; font-weight: 700; color: #1F2937; margin: 0;">Culture & Benefits</h3>
+            <a href="#" style="color: #3B82F6; text-decoration: none; font-weight: 600; font-size: 0.9rem;">Edit</a>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div style="padding: 1rem; background: #F9FAFB; border-radius: 0.375rem;">
+                <p style="font-weight: 700; color: #1F2937; margin: 0 0 0.5rem 0;">Health Insurance</p>
+                <p style="color: #6B7280; font-size: 0.9rem; margin: 0;">Comprehensive coverage for all employees</p>
+            </div>
+            
+            <div style="padding: 1rem; background: #F9FAFB; border-radius: 0.375rem;">
+                <p style="font-weight: 700; color: #1F2937; margin: 0 0 0.5rem 0;">Flexible Work</p>
+                <p style="color: #6B7280; font-size: 0.9rem; margin: 0;">Remote and flexible working options</p>
+            </div>
+            
+            <div style="padding: 1rem; background: #F9FAFB; border-radius: 0.375rem;">
+                <p style="font-weight: 700; color: #1F2937; margin: 0 0 0.5rem 0;">Professional Growth</p>
+                <p style="color: #6B7280; font-size: 0.9rem; margin: 0;">Learning budget and career development</p>
+            </div>
+            
+            <div style="padding: 1rem; background: #F9FAFB; border-radius: 0.375rem;">
+                <p style="font-weight: 700; color: #1F2937; margin: 0 0 0.5rem 0;">Competitive Salary</p>
+                <p style="color: #6B7280; font-size: 0.9rem; margin: 0;">Competitive compensation packages</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

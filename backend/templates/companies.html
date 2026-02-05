@@ -1,0 +1,238 @@
+{% extends 'base.html' %}
+
+{% block title %}Companies - Online Job Portal{% endblock %}
+
+{% block content %}
+<div style="max-width: 1280px; margin: 0 auto; padding: 3rem 2rem;">
+    <div style="margin-bottom: 3rem;">
+        <h1 style="font-size: 2.5rem; font-weight: 800; color: #1F2937; margin: 0 0 0.5rem 0;">Explore Companies</h1>
+        <p style="color: #6B7280; font-size: 1rem; margin: 0;">Discover amazing companies and explore job opportunities</p>
+    </div>
+
+    <!-- Search and Filter -->
+    <div style="display: grid; grid-template-columns: 1fr 200px 150px; gap: 1rem; margin-bottom: 2rem;">
+        <input type="text" placeholder="Search companies..." style="padding: 0.75rem 1rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+        <select style="padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; background: white; font-weight: 600; cursor: pointer;">
+            <option>All Sizes</option>
+            <option>Startup</option>
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+        </select>
+        <select style="padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; background: white; font-weight: 600; cursor: pointer;">
+            <option>All Industries</option>
+            <option>Technology</option>
+            <option>Finance</option>
+            <option>Healthcare</option>
+            <option>Retail</option>
+        </select>
+    </div>
+
+    <!-- Companies Grid -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem;">
+        <!-- Company Card 1 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #3B82F6 0%, #2563EB 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #3B82F6; font-weight: 800; font-size: 2rem;">TC</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">Tech Company Inc.</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Information Technology</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    Leading provider of innovative tech solutions and software development services.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">500+ Employees</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #3B82F6; font-weight: 700; margin: 0;">24</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #3B82F6; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#2563EB'" onMouseLeave="this.style.background='#3B82F6'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#374151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Company Card 2 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #10B981 0%, #059669 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #10B981; font-weight: 800; font-size: 2rem;">FS</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">FinTech Solutions</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Financial Services</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    Innovative financial technology company revolutionizing digital banking and payments.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">200-500</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #10B981; font-weight: 700; margin: 0;">18</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #10B981; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#059669'" onMouseLeave="this.style.background='#10B981'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#374151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Company Card 3 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #A855F7 0%, #9333EA 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #A855F7; font-weight: 800; font-size: 2rem;">HC</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">HealthCare Plus</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Healthcare & Wellness</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    Leading healthcare provider dedicated to improving patient outcomes and wellness.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">1000+</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #A855F7; font-weight: 700; margin: 0;">32</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #A855F7; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#9333EA'" onMouseLeave="this.style.background='#A855F7'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#374151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Company Card 4 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #F59E0B; font-weight: 800; font-size: 2rem;">RS</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">Retail Solutions</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Retail & E-Commerce</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    Global retail company providing comprehensive e-commerce and supply chain solutions.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">5000+</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #F59E0B; font-weight: 700; margin: 0;">45</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #F59E0B; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#D97706'" onMouseLeave="this.style.background='#F59E0B'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#374151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Company Card 5 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #EC4899 0%, #DB2777 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #EC4899; font-weight: 800; font-size: 2rem;">MA</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">Media & Arts</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Media & Entertainment</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    Creative company specializing in digital media, content creation, and entertainment.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">100-200</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #EC4899; font-weight: 700; margin: 0;">12</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #EC4899; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#DB2777'" onMouseLeave="this.style.background='#EC4899'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#374151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+
+        <!-- Company Card 6 -->
+        <div style="background: white; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: all 0.3s;" onMouseEnter="this.style.boxShadow='0 20px 40px rgba(0,0,0,0.12)'; this.style.transform='translateY(-8px)'" onMouseLeave="this.style.boxShadow='0 2px 8px rgba(0,0,0,0.06)'; this.style.transform='translateY(0)'">
+            <div style="height: 120px; background: linear-gradient(135deg, #06B6D4 0%, #0891B2 100%); display: flex; align-items: center; justify-content: center;">
+                <div style="width: 80px; height: 80px; background: white; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: #06B6D4; font-weight: 800; font-size: 2rem;">EL</div>
+            </div>
+
+            <div style="padding: 1.5rem;">
+                <h3 style="font-size: 1.15rem; font-weight: 700; color: #1F2937; margin: 0 0 0.25rem 0;">EduLearn Platforms</h3>
+                <p style="color: #6B7280; font-size: 0.85rem; margin: 0 0 1rem 0; font-weight: 500;">Education & Training</p>
+                
+                <p style="color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 1rem 0;">
+                    EdTech company providing online learning platforms and professional training courses.
+                </p>
+
+                <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 1rem; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">
+                    <div>
+                        <p style="color: #6B7280; margin: 0;">Size</p>
+                        <p style="color: #1F2937; font-weight: 600; margin: 0;">300-500</p>
+                    </div>
+                    <div style="text-align: right;">
+                        <p style="color: #6B7280; margin: 0;">Open Jobs</p>
+                        <p style="color: #06B6D4; font-weight: 700; margin: 0;">21</p>
+                    </div>
+                </div>
+
+                <a href="#" style="display: block; background: #06B6D4; color: white; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s; margin-bottom: 0.5rem;" onMouseEnter="this.style.background='#0891B2'" onMouseLeave="this.style.background='#06B6D4'">
+                    View Jobs
+                </a>
+                <a href="#" style="display: block; background: #F3F4F6; color: #6B7280; text-align: center; padding: 0.75rem; border-radius: 0.375rem; text-decoration: none; font-weight: 600; font-size: 0.9rem; transition: all 0.3s;" onMouseEnter="this.style.background='#E5E7EB'; this.style.color='#354151'" onMouseLeave="this.style.background='#F3F4F6'; this.style.color='#6B7280'">
+                    Company Profile
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

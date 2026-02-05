@@ -1,0 +1,167 @@
+{% extends 'base.html' %}
+
+{% block title %}Settings - Online Job Portal{% endblock %}
+
+{% block content %}
+<div style="max-width: 900px; margin: 0 auto; padding: 3rem 2rem;">
+    <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 2rem; color: #1F2937;">Account Settings</h1>
+    
+    <div style="display: grid; grid-template-columns: 200px 1fr; gap: 2rem;">
+        <!-- Settings Navigation -->
+        <div>
+            <nav style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); overflow: hidden;">
+                <a href="#account" style="display: block; padding: 1rem 1.5rem; color: #3B82F6; background: #EFF6FF; border-left: 3px solid #3B82F6; text-decoration: none; font-weight: 600; border: none; cursor: pointer; text-align: left;">Account</a>
+                <a href="#email" style="display: block; padding: 1rem 1.5rem; color: #6B7280; text-decoration: none; font-weight: 600; border: none; cursor: pointer; text-align: left; border-bottom: 1px solid #E5E7EB; transition: all 0.3s;" onMouseEnter="this.style.background='#F9FAFB'; this.style.color='#3B82F6'" onMouseLeave="this.style.background='transparent'; this.style.color='#6B7280'">Email & Password</a>
+                <a href="#notifications" style="display: block; padding: 1rem 1.5rem; color: #6B7280; text-decoration: none; font-weight: 600; border: none; cursor: pointer; text-align: left; border-bottom: 1px solid #E5E7EB; transition: all 0.3s;" onMouseEnter="this.style.background='#F9FAFB'; this.style.color='#3B82F6'" onMouseLeave="this.style.background='transparent'; this.style.color='#6B7280'">Notifications</a>
+                <a href="#privacy" style="display: block; padding: 1rem 1.5rem; color: #6B7280; text-decoration: none; font-weight: 600; border: none; cursor: pointer; text-align: left; border-bottom: 1px solid #E5E7EB; transition: all 0.3s;" onMouseEnter="this.style.background='#F9FAFB'; this.style.color='#3B82F6'" onMouseLeave="this.style.background='transparent'; this.style.color='#6B7280'">Privacy</a>
+                <a href="#danger" style="display: block; padding: 1rem 1.5rem; color: #EF4444; text-decoration: none; font-weight: 600; border: none; cursor: pointer; text-align: left; transition: all 0.3s;" onMouseEnter="this.style.background='#FEF2F2'" onMouseLeave="this.style.background='transparent'">Danger Zone</a>
+            </nav>
+        </div>
+
+        <!-- Settings Content -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+            <!-- Account Settings -->
+            <div id="account" style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+                <h2 style="font-size: 1.5rem; font-weight: 700; color: #1F2937; margin: 0 0 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">Account Settings</h2>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Full Name</label>
+                    <input type="text" value="John Doe" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Username</label>
+                    <input type="text" value="johndoe" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                </div>
+
+                <div style="margin-bottom: 2rem;">
+                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Phone Number</label>
+                    <input type="tel" value="+1 (555) 123-4567" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                </div>
+
+                <button style="background: #3B82F6; color: white; padding: 0.75rem 2rem; border: none; border-radius: 0.375rem; font-weight: 600; cursor: pointer; transition: all 0.3s;" onMouseEnter="this.style.background='#2563EB'" onMouseLeave="this.style.background='#3B82F6'">Save Changes</button>
+            </div>
+
+            <!-- Email & Password -->
+            <div id="email" style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+                <h2 style="font-size: 1.5rem; font-weight: 700; color: #1F2937; margin: 0 0 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">Email & Password</h2>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Email Address</label>
+                    <div style="display: flex; gap: 0.5rem;">
+                        <input type="email" value="john@example.com" style="flex: 1; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                        <button style="background: #10B981; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 0.375rem; font-weight: 600; cursor: pointer; transition: all 0.3s; white-space: nowrap;" onMouseEnter="this.style.background='#059669'" onMouseLeave="this.style.background='#10B981'">Verify</button>
+                    </div>
+                    <p style="color: #10B981; font-size: 0.85rem; margin: 0.5rem 0 0 0;">✓ Email verified</p>
+                </div>
+
+                <div style="margin-bottom: 2rem; padding-top: 1rem; border-top: 1px solid #E5E7EB;">
+                    <h3 style="font-size: 1rem; font-weight: 700; color: #1F2937; margin: 0 0 1rem 0;">Change Password</h3>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Current Password</label>
+                        <input type="password" placeholder="Enter your current password" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                    </div>
+
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">New Password</label>
+                        <input type="password" placeholder="Enter new password" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem;">Confirm Password</label>
+                        <input type="password" placeholder="Confirm new password" style="width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; font-size: 0.95rem; transition: all 0.3s;" onFocus="this.style.borderColor='#3B82F6'; this.style.boxShadow='0 0 0 4px rgba(59,130,246,0.1)'" onBlur="this.style.borderColor='#D1D5DB'; this.style.boxShadow='none'" />
+                    </div>
+
+                    <button style="background: #3B82F6; color: white; padding: 0.75rem 2rem; border: none; border-radius: 0.375rem; font-weight: 600; cursor: pointer; transition: all 0.3s;" onMouseEnter="this.style.background='#2563EB'" onMouseLeave="this.style.background='#3B82F6'">Update Password</button>
+                </div>
+            </div>
+
+            <!-- Notifications -->
+            <div id="notifications" style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+                <h2 style="font-size: 1.5rem; font-weight: 700; color: #1F2937; margin: 0 0 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">Notification Preferences</h2>
+                
+                <div style="space-y: 1rem;">
+                    <label style="display: flex; align-items: center; padding: 1rem; margin-bottom: 1rem; background: #F9FAFB; border-radius: 0.375rem; cursor: pointer;">
+                        <input type="checkbox" checked style="width: 1.25rem; height: 1.25rem; cursor: pointer; margin-right: 1rem; accent-color: #3B82F6;" />
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #374151;">Job Recommendations</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Receive notifications about new job matches</div>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: center; padding: 1rem; margin-bottom: 1rem; background: #F9FAFB; border-radius: 0.375rem; cursor: pointer;">
+                        <input type="checkbox" checked style="width: 1.25rem; height: 1.25rem; cursor: pointer; margin-right: 1rem; accent-color: #3B82F6;" />
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #374151;">Application Updates</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Get notified when your applications are reviewed</div>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: center; padding: 1rem; margin-bottom: 1rem; background: #F9FAFB; border-radius: 0.375rem; cursor: pointer;">
+                        <input type="checkbox" style="width: 1.25rem; height: 1.25rem; cursor: pointer; margin-right: 1rem; accent-color: #3B82F6;" />
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #374151;">Email Newsletter</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Subscribe to our weekly job and industry news</div>
+                        </div>
+                    </label>
+
+                    <label style="display: flex; align-items: center; padding: 1rem; background: #F9FAFB; border-radius: 0.375rem; cursor: pointer;">
+                        <input type="checkbox" checked style="width: 1.25rem; height: 1.25rem; cursor: pointer; margin-right: 1rem; accent-color: #3B82F6;" />
+                        <div style="flex: 1;">
+                            <div style="font-weight: 600; color: #374151;">Messages</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Receive direct messages from employers</div>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Privacy -->
+            <div id="privacy" style="background: white; border-radius: 0.75rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); padding: 2rem;">
+                <h2 style="font-size: 1.5rem; font-weight: 700; color: #1F2937; margin: 0 0 1.5rem 0; padding-bottom: 1rem; border-bottom: 1px solid #E5E7EB;">Privacy Settings</h2>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: #F9FAFB; border-radius: 0.375rem; margin-bottom: 1rem;">
+                        <div>
+                            <div style="font-weight: 600; color: #374151;">Profile Visibility</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Allow employers to see your profile</div>
+                        </div>
+                        <select style="padding: 0.5rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; background: white; font-weight: 600; cursor: pointer;">
+                            <option>Public</option>
+                            <option>Private</option>
+                        </select>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: #F9FAFB; border-radius: 0.375rem;">
+                        <div>
+                            <div style="font-weight: 600; color: #374151;">Search Visibility</div>
+                            <div style="color: #6B7280; font-size: 0.85rem;">Allow search engines to index your profile</div>
+                        </div>
+                        <select style="padding: 0.5rem; border: 1px solid #D1D5DB; border-radius: 0.375rem; background: white; font-weight: 600; cursor: pointer;">
+                            <option>Visible</option>
+                            <option>Hidden</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Danger Zone -->
+            <div id="danger" style="background: #FEF2F2; border-radius: 0.75rem; border: 2px solid #FCA5A5; padding: 2rem;">
+                <h2 style="font-size: 1.5rem; font-weight: 700; color: #DC2626; margin: 0 0 1.5rem 0;">Danger Zone</h2>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <h3 style="font-size: 1rem; font-weight: 700; color: #374151; margin: 0 0 0.5rem 0;">Deactivate Account</h3>
+                    <p style="color: #6B7280; margin: 0 0 1rem 0; font-size: 0.9rem;">Temporarily disable your account. You can reactivate it anytime.</p>
+                    <button style="background: #FCD34D; color: #D97706; padding: 0.75rem 1.5rem; border: none; border-radius: 0.375rem; font-weight: 600; cursor: pointer; transition: all 0.3s;" onMouseEnter="this.style.background='#FBBF24'" onMouseLeave="this.style.background='#FCD34D'">Deactivate Account</button>
+                </div>
+
+                <div style="padding-top: 1rem; border-top: 1px solid #FCA5A5;">
+                    <h3 style="font-size: 1rem; font-weight: 700; color: #DC2626; margin: 1rem 0 0.5rem 0;">Delete Account</h3>
+                    <p style="color: #6B7280; margin: 0 0 1rem 0; font-size: 0.9rem;">Permanently delete your account and all associated data. This action cannot be undone.</p>
+                    <button style="background: #EF4444; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 0.375rem; font-weight: 600; cursor: pointer; transition: all 0.3s;" onMouseEnter="this.style.background='#DC2626'" onMouseLeave="this.style.background='#EF4444'">Delete Account Permanently</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
